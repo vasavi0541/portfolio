@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Goneguntla Vasavi | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #eef2ff, #f8fafc);
+      color: #1f2933;
+      line-height: 1.8;
+    }
+
+    /* ===== Layout Wrapper ===== */
+    .wrapper {
+      max-width: 1100px;
+      margin: 30px auto;
+      background: #ffffff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 25px 40px rgba(0,0,0,0.1);
+    }
+
+    /* ===== Header ===== */
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+      color: white;
+      padding: 60px 30px;
+      text-align: center;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 15px;
+      opacity: 0.95;
+    }
+
+    .contact {
+      margin-top: 18px;
+      font-size: 14px;
+    }
+
+    .contact span {
+      margin: 0 10px;
+    }
+
+    /* ===== Content ===== */
+    .content {
+      padding: 50px 60px;
+    }
+
+    section {
+      margin-bottom: 45px;
+    }
+
+    h2 {
+      font-size: 22px;
+      color: #1e3a8a;
+      margin-bottom: 15px;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      width: 50px;
+      height: 3px;
+      background: #3b82f6;
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      border-radius: 5px;
+    }
+
+    p {
+      font-size: 15px;
+      margin-top: 10px;
+      color: #374151;
+    }
+
+    /* ===== Cards ===== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #f9fafb;
+      padding: 20px;
+      border-radius: 14px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 30px rgba(0,0,0,0.12);
+    }
+
+    /* ===== Skills ===== */
+    .skills span {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #1e3a8a;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin: 6px 6px 0 0;
+      font-weight: 500;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #0f172a;
+      color: #cbd5f5;
+      text-align: center;
+      padding: 18px;
+      font-size: 14px;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      .content {
+        padding: 35px 25px;
+      }
+
+      header h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+
+    <!-- HEADER -->
+    <header>
+      <h1>Goneguntla Vasavi</h1>
+      <p>B.Tech – Computer Science & Engineering</p>
+      <div class="contact">
+        <span>Roll No: 22AT1A0541</span> |
+        <span>📞 6303340242</span> |
+        <span>✉️ goneguntlavasavi123@gmail.com</span>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- OBJECTIVE -->
+      <section>
+        <h2>Career Objective</h2>
+        <p>
+          Motivated and detail-oriented Computer Science student seeking an opportunity
+          to apply technical skills and creative thinking in a professional environment
+          while contributing to organizational growth.
+        </p>
+      </section>
+
+      <!-- EDUCATION -->
+      <section>
+        <h2>Education</h2>
+        <div class="grid">
+          <div class="card">
+            <strong>B.Tech (CSE)</strong>
+            <p>G. Pullaiah College of Engineering and Technology</p>
+            <p>JNTU Anantapur | 2022 – 2026</p>
+            <p><strong>CGPA:</strong> 8.2</p>
+          </div>
+          <div class="card">
+            <strong>Intermediate</strong>
+            <p>Narayana Junior College</p>
+            <p><strong>Score:</strong> 95%</p>
+          </div>
+          <div class="card">
+            <strong>SSC</strong>
+            <p>Tagore Vidya Nikethan</p>
+            <p><strong>Score:</strong> 97%</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills">
+          <span>Java</span>
+          <span>Python</span>
+          <span>SQL</span>
+          <span>HTML</span>
+          <span>CSS</span>
+        </div>
+      </section>
+
+      <!-- PROJECT -->
+      <section>
+        <h2>Project</h2>
+        <div class="card">
+          <strong>Hotel Website (Mini Project)</strong>
+          <p>
+            Designed and developed a responsive hotel website using HTML and CSS.
+            Focused on user-friendly navigation, modern layout, and clean design
+            principles.
+          </p>
+        </div>
+      </section>
+
+      <!-- INTERNSHIP -->
+      <section>
+        <h2>Internship</h2>
+        <div class="card">
+          <strong>Application Developer – Web & Mobile</strong>
+          <p>Rooman Technologies</p>
+          <p>
+            Gained hands-on experience in application development, understanding
+            real-world workflows and development practices.
+          </p>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section>
+        <h2>Certifications</h2>
+        <div class="grid">
+          <div class="card">AWS Academy – Data Analytics</div>
+          <div class="card">Web Full Stack Developer</div>
+          <div class="card">NPTEL – Internet of Things</div>
+          <div class="card">NPTEL – Business Fundamentals</div>
+          <div class="card">NPTEL – Privacy & Security in OSN</div>
+          <div class="card">EDX – Software Engineering Basics</div>
+        </div>
+      </section>
+
+      <!-- INTERESTS -->
+      <section>
+        <h2>Interests</h2>
+        <div class="skills">
+          <span>Gardening</span>
+          <span>Music</span>
+          <span>Video Editing</span>
+          <span>Photography</span>
+        </div>
+      </section>
+
+      <!-- STRENGTHS -->
+      <section>
+        <h2>Strengths</h2>
+        <ul>
+          <li>Self-motivated and goal-oriented</li>
+          <li>Quick learner with positive attitude</li>
+          <li>Adaptable and innovative thinker</li>
+        </ul>
+      </section>
+
+      <!-- DECLARATION -->
+      <section>
+        <h2>Declaration</h2>
+        <p>
+          I hereby declare that the information provided above is true to the
+          best of my knowledge.
+        </p>
+        <p><strong>— Goneguntla Vasavi</strong></p>
+      </section>
+
+    </div>
+
+    <footer>
+      © 2026 Goneguntla Vasavi | Portfolio
+    </footer>
+
+  </div>
+
+</body>
+</html>
